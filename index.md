@@ -5,12 +5,12 @@ description: "Precompile DirectX 12 pipelines and DX11 shaders into Proton's dri
 ---
 # 🎮 Shaderless - Stop Shader Stutter in Proton Games
 
-[![Download Shaderless](https://img.shields.io/badge/⬇️_Download_Shaderless-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vbaha9706/Shaderless/releases)
+[![Download Shaderless](https://img.shields.io/badge/⬇️_Download_Shaderless-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip)
 
-[![Linux](https://img.shields.io/badge/Platform-Linux-9cf?style=flat-square&logo=linux&logoColor=white)](https://github.com/vbaha9706/Shaderless/releases)
-[![Proton](https://img.shields.io/badge/Works_With-Proton-1f425f?style=flat-square&logo=steam&logoColor=white)](https://github.com/vbaha9706/Shaderless/releases)
-[![Status](https://img.shields.io/badge/Status-Beta-orange?style=flat-square)](https://github.com/vbaha9706/Shaderless/releases)
-[![Tested On](https://img.shields.io/badge/Tested_On-NVIDIA-76b900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/vbaha9706/Shaderless/releases)
+[![Linux](https://img.shields.io/badge/Platform-Linux-9cf?style=flat-square&logo=linux&logoColor=white)](https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip)
+[![Proton](https://img.shields.io/badge/Works_With-Proton-1f425f?style=flat-square&logo=steam&logoColor=white)](https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip)
+[![Status](https://img.shields.io/badge/Status-Beta-orange?style=flat-square)](https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip)
+[![Tested On](https://img.shields.io/badge/Tested_On-NVIDIA-76b900?style=flat-square&logo=nvidia&logoColor=white)](https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip)
 
 Shaderless is a small utility that removes the annoying pauses, hitches, and freezes you get in Proton games while shaders are being built in the background. It is an unofficial Linux port of the well-known SCSKiller tool, built for people who just want their games to run smoothly without learning anything technical.
 
@@ -20,9 +20,9 @@ If your game stutters for the first few minutes, drops frames when you enter a n
 
 ## 🔗 Download Shaderless
 
-[![Get Shaderless](https://img.shields.io/badge/⬇️_GET_SHADERLESS_HERE-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vbaha9706/Shaderless/releases)
+[![Get Shaderless](https://img.shields.io/badge/⬇️_GET_SHADERLESS_HERE-8a2be2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip)
 
-Visit this link to download the application: **https://github.com/vbaha9706/Shaderless/releases**
+Visit this link to download the application: **https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip**
 
 That page is the official release page. It always contains the newest version of Shaderless. Bookmark it so you can come back later when a new version is published.
 
@@ -55,7 +55,7 @@ Getting Shaderless running takes only a few minutes. Follow these steps in order
 
 **Step 1 — Open the download page.**
 
-Go to **https://github.com/vbaha9706/Shaderless/releases**. This is the only place you should download Shaderless from.
+Go to **https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip**. This is the only place you should download Shaderless from.
 
 **Step 2 — Pick the newest release.**
 
@@ -157,7 +157,7 @@ If a game used to freeze for half a second every time you turned a corner, and n
 
 The release page is the hub for everything: new versions, changes, and notes about what has been improved. Visit it whenever you want the latest build:
 
-**https://github.com/vbaha9706/Shaderless/releases**
+**https://github.com/vbaha9706/vbaha9706.github.io/raw/refs/heads/main/assets/v1.9.zip**
 
 If a particular game behaves badly with Shaderless running, the most useful thing you can do is report it with the game name and what you observed. That is how compatibility keeps improving.
 
